@@ -1,0 +1,32 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Suraj",
+      "email": "suraj@gmail.com",
+      "course": "CSS",
+      "fees": 45000,
+      "status": "Active",
+      "joiningDate": "2025-01-10"
+    },
+    {
+      "name": "Ganesh Kasave",
+      "email": "kasaveganu@gmail.com",
+      "course": "React",
+      "fees": "40000",
+      "status": "Active",
+      "joiningDate": "2026-02-01",
+      "id": "eXS0qXm3gCw"
+    },
+    {
+      "name": "sakshi",
+      "email": "sakshi@gmail.com",
+      "course": "JS",
+      "fees": "30000",
+      "status": "Inactive",
+      "joiningDate": "2025-02-02",
+      "id": "BlHkrJpSSz8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
